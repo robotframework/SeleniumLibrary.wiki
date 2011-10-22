@@ -1,0 +1,1 @@
+Welcome to the robotframework-selenium2library wiki!
