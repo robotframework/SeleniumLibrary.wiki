@@ -44,7 +44,7 @@ Modified Keywords
 - Choose File - Pulled remote files support
 - Click Button - Removed dont_wait argument
 - Click Element - Removed dont_wait and coordinates arguments
-- Click Image - Femoved dont_wait argument
+- Click Image - Removed dont_wait argument
 - Click Link - Removed dont_wait argument
 - Double Click Element - Removed dont_wait and coordinates arguments
 - Go Back - Removed dont_wait argument
