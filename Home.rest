@@ -10,7 +10,7 @@ Topics
 - `Keyword documentation`_
 - `README file`_ (overview)
 - `BUILD readme file`_ (notes for developers)
-- [[Differences From SeleniumLibrary|Differences From SeleniumLibrary]]
+- [[Differences from SeleniumLibrary|Differences From SeleniumLibrary]]
 
 
 Development Status
