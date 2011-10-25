@@ -39,14 +39,25 @@ New Keywords
 Modified Keywords
 -----------------
 
-- 
+- Choose File - Pulled remote files support
+- Click Button - Removed dont_wait argument
+- Click Element - Removed dont_wait and coordinates arguments
+- Click Image - Femoved dont_wait argument
+- Click Link - Removed dont_wait argument
+- Double Click Element - Removed dont_wait and coordinates arguments
+- Go Back - Removed dont_wait argument
+- Open Context Menu - Removed offset argument
+- Press Key - Removed dont_wait argument
+- Select All From List - Removed wait argument
+- Select Radio Button - Removed wait argument
+- Submit Form - Removed dont_wait argument
 
 
 Removed Keywords
 ----------------
 
 - Flex-related keywords
-- Capture Screenshot (better support for Capture Page Screenshot in Selenium 2/WebDriver, and conversely no support for full screen screenshot)
 - Call Selenium API
+- Capture Screenshot (better support for Capture Page Screenshot in Selenium 2/WebDriver, and conversely no support for full screen screenshot)
 - Press Key Native (requires Advanced User Interactions API which isn't quite ready to support this)
 - Wait Until Page Loaded (Selenium 2/WebDriver is blocking API, so this is not important/less important)
