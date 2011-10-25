@@ -32,8 +32,10 @@ Importing the Library
 New Keywords
 ------------
 
-- Get Selenium Speed (convenience keyword)
-- Get Selenium Timeout (convenience keyword)
+- Get Selenium Speed
+- Get Selenium Timeout
+- Log Title
+- Log Location
 
 
 Modified Keywords
@@ -57,7 +59,11 @@ Removed Keywords
 ----------------
 
 - Flex-related keywords
+- Add Location Strategy
 - Call Selenium API
 - Capture Screenshot (better support for Capture Page Screenshot in Selenium 2/WebDriver, and conversely no support for full screen screenshot)
+- Drag And Drop (requires Advanced User Interactions API which isn't quite ready to support this)
 - Press Key Native (requires Advanced User Interactions API which isn't quite ready to support this)
+- Start Selenium Server
+- Stop Selenium Server
 - Wait Until Page Loaded (Selenium 2/WebDriver is blocking API, so this is not important/less important)
