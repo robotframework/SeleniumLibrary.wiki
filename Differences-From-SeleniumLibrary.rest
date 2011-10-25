@@ -1,0 +1,52 @@
+Differences From SeleniumLibrary
+================================
+
+For the 1.0 release, this library will strive to implement as many of SeleniumLibrary keywords as possible so that migration from one to the other will be reasonable. This page is a best attempt to capture the differences between the two libraries for those interested in migrating.
+
+| This library was forked from SeleniumLibrary 2.7, so the comparison is against this set of keywords:
+| http://robotframework-seleniumlibrary.googlecode.com/hg/doc/SeleniumLibrary.html?r=2.7
+
+
+Overview
+----------------
+
+- Very minor changes to locators
+- No Flex support (simply for expedience, sure this will get retrofitted in at some point)
+- `wait` and `dont_wait` arguments removed from keywords (Selenium 2/WebDriver is blocking API, so waiting/not waiting is handled naturally)
+- `coordinates` arguments removed from click keywords (requires Advanced User Interactions API which isn't quite ready to support this)
+
+
+Locators
+----------------
+
+- No wildcard support in locators
+- Added new prefixes/strategies in locators: link=, css=, tag=
+
+
+Importing the Library
+---------------------
+
+- server_host, server_port, and jar_path arguments removed (for obvious reasons)
+
+
+New Keywords
+------------
+
+- Get Selenium Speed (convenience keyword)
+- Get Selenium Timeout (convenience keyword)
+
+
+Modified Keywords
+-----------------
+
+- 
+
+
+Removed Keywords
+----------------
+
+- Flex-related keywords
+- Capture Screenshot (better support for Capture Page Screenshot in Selenium 2/WebDriver, and conversely no support for full screen screenshot)
+- Call Selenium API
+- Press Key Native (requires Advanced User Interactions API which isn't quite ready to support this)
+- Wait Until Page Loaded (Selenium 2/WebDriver is blocking API, so this is not important/less important)
