@@ -1,0 +1,30 @@
+Home
+====
+
+Selenium2Library is a web testing library for `Robot Framework`_ that uses the `Selenium 2/WebDriver`_ libraries. It is a fork of SeleniumLibrary_ (which uses the `Selenium 1/RC`_ libraries) and strives to implement as many of the same keywords as possible to ease migration. See the README_ for more information.
+
+| Keyword documentation:
+| http://rtomac.github.com/robotframework-selenium2library/doc/Selenium2Library.html
+
+Development Status
+------------------
+
+We are working toward a 1.0 release. To get there, the following environments need to be verified against the acceptance tests:
+
+===========  ============  ===================  =========  ====================================
+Platform     Browser       Who?                 Verified?  Notes
+===========  ============  ===================  =========  ====================================
+Mac OS X     Firefox 7
+Mac OS X     Chrome 13+
+Linux        Firefox 7
+Linux        Chrome 13+
+Windows      Firefox 7     Ryan Tomac           Yes        Windows 7 x64 + Firefox 7
+Windows      Chrome 13+    Ryan Tomac
+Windows      IE 9
+===========  ============  ===================  =========  ====================================
+
+.. _Robot Framework: http://code.google.com/p/robotframework/
+.. _Selenium 2/WebDriver: http://seleniumhq.org/docs/03_webdriver.html
+.. _SeleniumLibrary: http://code.google.com/p/robotframework-seleniumlibrary/
+.. _Selenium 1/RC: http://seleniumhq.org/docs/05_selenium_rc.html
+.. _README: https://github.com/rtomac/robotframework-selenium2library/blob/master/README.rest
