@@ -3,8 +3,13 @@ Home
 
 Selenium2Library is a web testing library for `Robot Framework`_ that uses the `Selenium 2/WebDriver`_ libraries. It is a fork of SeleniumLibrary_ (which uses the `Selenium 1/RC`_ libraries) and strives to implement as many of the same keywords as possible to ease migration. See the README_ for more information.
 
-| Keyword documentation:
-| http://rtomac.github.com/robotframework-selenium2library/doc/Selenium2Library.html
+
+Topics
+------
+
+- `Keyword documentation`_
+- `README file`_ (overview)
+- `BUILD readme file`_ (notes for developers)
 
 
 Development Status
@@ -25,12 +30,13 @@ Windows      IE 9
 ===========  ============  ===================  =========  ====================================
 
 
-Topics
-------
+Further Development
+-------------------
 
-- `Keyword documentation`_
-- `README file`_ (overview)
-- `BUILD readme file`_ (notes for developers)
+While not required for a 1.0 release, the following will be important to address in the near future:
+
+- Support for remote web driver (important for those doing remote automation *and* for those wanting to run against a local Selenium Server, i.e. as a way to use the Java Bindings before there is support in the library for them)
+- Abstraction layer between keywords and Selenium Python bindings so that Java bindings under Jython can also be supported
 
 
 .. _Robot Framework: http://code.google.com/p/robotframework/
