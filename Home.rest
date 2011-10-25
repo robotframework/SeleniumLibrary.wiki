@@ -35,6 +35,7 @@ Further Development
 
 While not required for a 1.0 release, the following will be important to address in the near future:
 
+- Implement `Add Location Strategy` keyword, should be possible w/o Selenium Server
 - Support for remote web driver (important for those doing remote automation *and* for those wanting to run against a local Selenium Server, i.e. as a way to use the Java Bindings before there is support in the library for them)
 - Abstraction layer between keywords and Selenium Python bindings so that Java bindings under Jython can also be supported
 
