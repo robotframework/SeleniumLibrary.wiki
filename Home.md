@@ -2,5 +2,5 @@ Selenium2Library is a web testing library for [Robot Framework](http://code.goog
 
 It is a fork of SeleniumLibrary (which uses [Selenium 1/RC](http://seleniumhq.org/docs/05_selenium_rc.html)) and strives to implement as many of the same keywords as possible for easy migration.
 
-Keyword documentation:
+Keyword documentation:  
 http://rtomac.github.com/robotframework-selenium2library/doc/Selenium2Library.html
