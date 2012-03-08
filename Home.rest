@@ -8,37 +8,10 @@ Topics
 ------
 
 - `Keyword documentation`_
-- `README file`_ (overview)
+- `README file`_ (overview of the project)
+- `INSTALL readme file`_ (installation instructions, how to get started)
 - `BUILD readme file`_ (notes for developers)
 - [[Differences from SeleniumLibrary|Differences From SeleniumLibrary]]
-
-
-Development Status
-------------------
-
-We are working toward a 1.0 release. To get there, the following environments need to be verified against the acceptance tests:
-
-===========  ============  ===================  =========  ====================================
-Platform     Browser       Who?                 Verified?  Notes
-===========  ============  ===================  =========  ====================================
-Mac OS X     Firefox 7
-Mac OS X     Chrome 13+
-Linux        Firefox 7
-Linux        Chrome 13+
-Windows      Firefox 7     Ryan Tomac           Yes        Windows 7 x64 + Firefox 7
-Windows      Chrome 13+    Ryan Tomac
-Windows      IE 9
-===========  ============  ===================  =========  ====================================
-
-
-Further Development
--------------------
-
-While not required for a 1.0 release, the following will be important to address in the near future:
-
-- Implement `Add Location Strategy` keyword, should be possible w/o Selenium Server
-- Support for remote web driver (important for those doing remote automation *and* for those wanting to run against a local Selenium Server, i.e. as a way to use the Java Bindings before there is support in the library for them)
-- Abstraction layer between keywords and Selenium Python bindings so that Java bindings under Jython can also be supported
 
 
 .. _Robot Framework: http://code.google.com/p/robotframework/
@@ -48,4 +21,5 @@ While not required for a 1.0 release, the following will be important to address
 .. _README: /rtomac/robotframework-selenium2library/blob/master/README.rest
 .. _Keyword documentation: http://rtomac.github.com/robotframework-selenium2library/doc/Selenium2Library.html
 .. _README file: README_
+.. _INSTALL readme file: /rtomac/robotframework-selenium2library/blob/master/INSTALL.rest
 .. _BUILD readme file: /rtomac/robotframework-selenium2library/blob/master/BUILD.rest
