@@ -3,7 +3,7 @@ Differences From SeleniumLibrary
 
 At initial release, this library strives to implement as many of SeleniumLibrary keywords as possible so that migration from one to the other will be reasonable. This page is a best attempt to capture the differences between the two libraries for those interested in migrating.
 
-| This library was forked from SeleniumLibrary 2.8 (on 8/8), so the comparison is against this set of keywords:
+| This library was forked from SeleniumLibrary 2.8 (on 8/8/11), so the comparison is against this set of keywords:
 | http://robotframework-seleniumlibrary.googlecode.com/hg/doc/SeleniumLibrary.html?r=2.8
 
 
