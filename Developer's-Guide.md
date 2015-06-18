@@ -3,7 +3,7 @@
 Building a Distribution
 -----------------------
 
-To build a distribution, run::
+To build a distribution, run:
 
 	python build_dist.py <path to python 2.6 binary> <path to python 2.7 binary>
 
