@@ -1,6 +1,6 @@
 # Overview
 
-This page serves as a Wish and To Do lists, and definition of new features like, for example, new keywords. One of the objectives is to prepare development, designing a guiding path for the features to be implemented. This will allow developers (testers and programmers) to remove waist and prioritize features.
+This page serves as a Wish and To Do lists, and definition of new features like, for example, new keywords. One of the objectives is to prepare development, designing a guiding path for the features to be implemented. This will allow developers (testers and programmers) to remove waste and prioritize features.
 
 ## Template for proposals
 
