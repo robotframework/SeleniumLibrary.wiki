@@ -12,7 +12,7 @@ Topics
 - `INSTALL readme file`_ (installation instructions, how to get started)
 - `BUILD readme file`_ (notes for developers)
 - [[Differences from SeleniumLibrary|Differences From SeleniumLibrary]]
-
+- `Features Development`_ (proposals of new features)
 
 .. _Robot Framework: http://code.google.com/p/robotframework/
 .. _Selenium 2/WebDriver: http://seleniumhq.org/docs/03_webdriver.html
