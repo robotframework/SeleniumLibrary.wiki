@@ -34,7 +34,10 @@ We want people to be free in the way they propose features, but a guiding model 
     * [3] It won't send numeric ASCII codes (\\09) (**open**) (see [4])
     * [4] It would send numeric ASCII codes (\\09) (**open**) (see [3] and [5])
     * [5] To escape numeric ASCII codes we enclose with separator (+09+) (**open**) (see [3] and [4])
-
+    * There will be the option `delay=` with default value `0` (**open**)
+      * This option will cause a delay in seconds between pressing the keys passed in different cells, or between keys if a single cell. Examples:
+`Press Keys | textarea | Keys1 | Keys2 | delay= 0.5 seconds` == Types "Keys1", waits 0.5 seconds and types "Keys2"
+`Press Keys | textarea | Keys1 | delay= 0.5 seconds` == Types "K" waits 0.5 seconds, types "e" waits 0.5 seconds, ..., types "1"
 
 
 
